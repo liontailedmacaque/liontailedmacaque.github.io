@@ -166,4 +166,7 @@ This page lists the versions and the changes that have been made. The most signi
 - Upcoming release
 - Corrected cxc6 to dxc6 in the introduction to Chapter 5
 - Added Mars to the options for c4 in the Appendix
-
+- Updated copyright page
+- Updated website link in Appendix
+- Added website link paragraph to Chapter 3
+- Removed 'https' from printed links
