@@ -170,3 +170,10 @@ This page lists the versions and the changes that have been made. The most signi
 - Updated website link in Appendix
 - Added website link paragraph to Chapter 3
 - Removed 'https' from printed links
+- Removed 'this is easier by hand' line from Chapter 3
+- Changed 'This Appendix' to 'These Notes' in Notes
+- Corrected Jan Gustaffson to Jan Gustafsson in Notes and Chapter 8
+- Corrected "opponents'" in Notes
+- Corrected "only one relevant consonant sound" to "at most one relevant consonant sound" in Notes
+- Change re-invented to reinvented in Notes
+- Corrected latex \& in Notes, and closing quote marks
