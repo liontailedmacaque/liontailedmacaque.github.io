@@ -177,3 +177,19 @@ This page lists the versions and the changes that have been made. The most signi
 - Corrected "only one relevant consonant sound" to "at most one relevant consonant sound" in Notes
 - Change re-invented to reinvented in Notes
 - Corrected latex \& in Notes, and closing quote marks
+- Update FIDE rules reference in Notes
+- Corrected 'to practise' in Chapter 8
+- Corrected 'Garayev' to 'Gareyev' in Chapter 8
+- Corrected 'jianggi' to 'janggi' in Chapter 8
+- Clarified description of Image Notation to first sound (not letter) and 'relevant' consonant sounds, in Chapter 8
+- Several small wording improvements in Chapter 7
+- Corrected reference to Chapter 2 (not 1), in Chapter 7, for aphantasia
+- Simplified 'in the same way' note in Notes, due to duplication with Chapter 7
+- Corrected 'learn this opening' to 'learn this endgame' in Chapter 6
+- Corrected 'after snowman magpie' to 'after anemone smokestack'. The diagram was already correct
+- Corrected 'you have played anemone' to 'you have played Antarctica'
+- Minor wording and grammar in Chapter 6
+- Corrected 'picture moves' to 'picture words' in Chapter 6
+- Minor style corrections to diagrams, no change in picture words, in Chapter 6
+- In Chapter 5, corrected written description of boarding gate to be 'rhinoceros machete'
+- Changed 'sardine' to 'sardines' in Appendix
