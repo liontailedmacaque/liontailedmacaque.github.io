@@ -188,8 +188,18 @@ This page lists the versions and the changes that have been made. The most signi
 - Corrected 'learn this opening' to 'learn this endgame' in Chapter 6
 - Corrected 'after snowman magpie' to 'after anemone smokestack'. The diagram was already correct
 - Corrected 'you have played anemone' to 'you have played Antarctica'
-- Minor wording and grammar in Chapter 6
+- Minor wording and grammar throughout book
 - Corrected 'picture moves' to 'picture words' in Chapter 6
 - Minor style corrections to diagrams, no change in picture words, in Chapter 6
 - In Chapter 5, corrected written description of boarding gate to be 'rhinoceros machete'
 - Changed 'sardine' to 'sardines' in Appendix
+- In Chapter 5 text, swapped 'limousine winch' and 'mammoth archerfish' order to match diagram
+- Added comma after 'however' starting a sentence throughout the book
+- Corrected note to Chapter 5 from 'crab' to 'crocodile' in Notes
+- Corrected x-ray to X-ray in Chapter 5
+- Corrected 'After climbing past the match and water lily into the train' to 'match and water lily' in Chapter 4
+- Corrected 'which I already memorised on the train tracks' to 'in the train tunnel' in Chapter 4
+- Added check mark (+) to White's Nxf6 in two places in Chapter 4
+- Changed 'match(D)' to 'match in ice' in Figure 4.5
+- Switched locations of 'jellyfish baguette' and 'Bigfoot baguette' in text, to match diagram, in Chapter 4
+- Corrected calling The Great Wave off Kanagawa a woodblock print instead of a painting
