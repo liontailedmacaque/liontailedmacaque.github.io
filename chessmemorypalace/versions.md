@@ -203,3 +203,11 @@ This page lists the versions and the changes that have been made. The most signi
 - Changed 'match(D)' to 'match in ice' in Figure 4.5
 - Switched locations of 'jellyfish baguette' and 'Bigfoot baguette' in text, to match diagram, in Chapter 4
 - Corrected calling The Great Wave off Kanagawa a woodblock print instead of a painting
+- Corrections in Appendix: removed ruin, headset, moved sheepdog, vulture, sparrowhawk, none of which were bolded recommendations. Also changed statue to stoat for recommended Qa1 due to ambiguous pronunciation. Removed tank, mink, donkey, monkey, chalk, algae, favourite, all due to ambiguous pronunciation. Corrected a few typography points.
+- Changed statue to sloth in Chapter 1 example; changed statue to stoat in Chapter 6
+- Updated record from 540 to 600 digits in Introduction, corrected 'over 1300' to '1300'
+- In Notes, corrected date of Timur Gareyev and Albert Silver's article from 12 March 2016 to 3 December 2016
+- Changed auditory lobe to auditory cortex, in Notes
+- More avoiding line breaks after Figure, Table, Chapter
+- More italicising chess moves that were not italicised
+- Clarified pronunciation of 'r' and 'jujube'
