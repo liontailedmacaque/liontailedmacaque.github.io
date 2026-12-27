@@ -213,3 +213,5 @@ This page lists the versions and the changes that have been made. The most signi
 - Clarified pronunciation of 'r' and 'jujube'
 - Corrected box at the bottom of Figure 6.7 (Bishop and Knight checkmate) from Bigfoot Alsatian to Bigfoot lychee
 - Changed box at the bottom of Figure 6.7 from puff of, pushcart to KING pushcart. Not a correction, original was also correct, this just adds an extra move in a variation at no memory cost
+- Shawarma corrected from Nf4 to Bf4 in Appendix
+- Recommending coffee maker instead of cafetiere for Rg8 due to ambiguous pronunciation
