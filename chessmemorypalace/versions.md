@@ -211,3 +211,5 @@ This page lists the versions and the changes that have been made. The most signi
 - More avoiding line breaks after Figure, Table, Chapter
 - More italicising chess moves that were not italicised
 - Clarified pronunciation of 'r' and 'jujube'
+- Corrected box at the bottom of Figure 6.7 (Bishop and Knight checkmate) from Bigfoot Alsatian to Bigfoot lychee
+- Changed box at the bottom of Figure 6.7 from puff of, pushcart to KING pushcart. Not a correction, original was also correct, this just adds an extra move in a variation at no memory cost
