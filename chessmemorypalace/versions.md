@@ -215,3 +215,4 @@ This page lists the versions and the changes that have been made. The most signi
 - Changed box at the bottom of Figure 6.7 from puff of, pushcart to KING pushcart. Not a correction, original was also correct, this just adds an extra move in a variation at no memory cost
 - Shawarma corrected from Nf4 to Bf4 in Appendix
 - Recommending coffee maker instead of cafetiere for Rg8 due to ambiguous pronunciation
+- In Appendix, recommend pom-pom instead of biomembrane, beef mince instead of bivium, sumo mat instead of simoom, safe cracker instead of sovkhoz, sofa fort instead of safe haven, some more alternative options
