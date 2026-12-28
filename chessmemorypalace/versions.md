@@ -163,7 +163,7 @@ This page lists the versions and the changes that have been made. The most signi
 - Standardised bold and italics in Area 5 and Area 6 of Spanish Exchange Airport memory palace description
 
 ### 2.7
-- Released 28 December 2026 ebook; a few days later print version
+- Released 28 December 2026 ebook
 - Corrected cxc6 to dxc6 in the introduction to Chapter 5
 - Added Mars to the options for c4 in the Appendix
 - Updated copyright page
