@@ -163,7 +163,7 @@ This page lists the versions and the changes that have been made. The most signi
 - Standardised bold and italics in Area 5 and Area 6 of Spanish Exchange Airport memory palace description
 
 ### 2.7
-- Upcoming release
+- Released 28 December 2026 ebook; a few days later print version
 - Corrected cxc6 to dxc6 in the introduction to Chapter 5
 - Added Mars to the options for c4 in the Appendix
 - Updated copyright page
@@ -216,3 +216,4 @@ This page lists the versions and the changes that have been made. The most signi
 - Shawarma corrected from Nf4 to Bf4 in Appendix
 - Recommending coffee maker instead of cafetiere for Rg8 due to ambiguous pronunciation
 - In Appendix, recommend pom-pom instead of biomembrane, beef mince instead of bivium, sumo mat instead of simoom, safe cracker instead of sovkhoz, sofa fort instead of safe haven, some more alternative options, beach towel instead of budget, snow angel instead of sin bin, algebra book instead of Algeria
+- Centred wide Figures
